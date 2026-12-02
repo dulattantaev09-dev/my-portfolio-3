@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Байланыс | Тантаев Дулат</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">ДТ</span>
+        <span>Д.Тантаев</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Басты бет</a></li>
+        <li><a href="about.html">Мен туралы</a></li>
+        <li><a href="skills.html">Дағдылар</a></li>
+        <li><a href="portfolio.html">Портфолио</a></li>
+        <li><a href="contact.html" class="active">Байланыс</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="icon-btn" id="theme-toggle" title="Қараңғы / Ашық режим" aria-label="Түс режимін ауыстыру">🌙</button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" title="Мәзір" aria-label="Мәзірді ашу">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-header fade-up">
+        <h1 class="page-title">Байланыс</h1>
+        <p class="page-subtitle">Ұсыныстар мен ынтымақтастық үшін маған хабарласыңыз</p>
+      </div>
+
+      <section class="grid-2 fade-up delay-1">
+        <div class="card">
+          <h3 class="card-title">Тікелей байланыс</h3>
+          <p class="card-text" style="margin-bottom: 20px;">
+            Маған Telegram арқылы жаза аласыз немесе төмендегі телефон нөміріне қоңырау шала аласыз:
+          </p>
+
+          <ul class="info-list" style="margin-bottom: 24px;">
+            <li><strong>Телефон:</strong> <a href="tel:+77778144464" style="color: var(--brand-primary); font-weight: 700;">+7 777 814 44 64</a></li>
+            <li><strong>Telegram:</strong> <a href="https://t.me/+77778144464" target="_blank" rel="noopener" style="color: var(--brand-primary); font-weight: 700;">t.me/+77778144464</a></li>
+          </ul>
+
+          <div class="btn-group">
+            <a href="https://t.me/+77778144464" target="_blank" rel="noopener" class="btn btn-primary">✈️ Telegram-ға өту</a>
+            <a href="tel:+77778144464" class="btn btn-outline">📞 Қоңырау шалу</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">Хабарлама жазу</h3>
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="sender-name">Атыңыз</label>
+              <input type="text" id="sender-name" class="form-control" placeholder="Атыңызды енгізіңіз" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-email">Email</label>
+              <input type="email" id="sender-email" class="form-control" placeholder="example@mail.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Хабарлама</label>
+              <textarea id="sender-message" class="form-control" rows="4" placeholder="Хабарламаңызды жазыңыз..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Жіберу</button>
+            <div id="form-feedback" class="form-feedback"></div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 Тантаев Дулат Сейтжапар. Барлық құқықтар қорғалған.</div>
+      <div class="footer-links">
+        <a href="tel:+77778144464">+7 777 814 44 64</a>
+        <a href="https://t.me/+77778144464" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
